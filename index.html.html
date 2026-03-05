@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Detector - Professional Trading Analysis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tradestyle.css">
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <a href="#home" class="logo">TRADE DETECTOR</a>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#topics">Topics</a></li>
+                    <li><a href="#details">Details</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                Call Now
+            </button>
+            
+            <div class="mobile-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg" id="parallax-bg"></div>
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>TRADE DETECTOR</h1>
+            <p>Advanced Market Analysis & Trading Intelligence Platform. Detect opportunities before they happen.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="document.getElementById('topics').scrollIntoView({behavior: 'smooth'})">
+                    Explore Topics
+                </button>
+                <button class="btn-secondary" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trading Ticker -->
+    <div class="ticker">
+        <div class="ticker-content">
+            <div class="ticker-item">
+                <span class="symbol">NIFTY 50</span>
+                <span class="price">22,456.80</span>
+                <span class="change">+1.2%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">SENSEX</span>
+                <span class="price">73,872.50</span>
+                <span class="change">+0.8%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">BANKNIFTY</span>
+                <span class="price">47,892.30</span>
+                <span class="change negative">-0.5%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">USD/INR</span>
+                <span class="price">82.85</span>
+                <span class="change">+0.2%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">GOLD</span>
+                <span class="price">₹62,450</span>
+                <span class="change">+1.5%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">CRUDE OIL</span>
+                <span class="price">$78.90</span>
+                <span class="change negative">-1.2%</span>
+            </div>
+            <!-- Duplicate for infinite scroll -->
+            <div class="ticker-item">
+                <span class="symbol">NIFTY 50</span>
+                <span class="price">22,456.80</span>
+                <span class="change">+1.2%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">SENSEX</span>
+                <span class="price">73,872.50</span>
+                <span class="change">+0.8%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">BANKNIFTY</span>
+                <span class="price">47,892.30</span>
+                <span class="change negative">-0.5%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">USD/INR</span>
+                <span class="price">82.85</span>
+                <span class="change">+0.2%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">GOLD</span>
+                <span class="price">₹62,450</span>
+                <span class="change">+1.5%</span>
+            </div>
+            <div class="ticker-item">
+                <span class="symbol">CRUDE OIL</span>
+                <span class="price">$78.90</span>
+                <span class="change negative">-1.2%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="parallax-container">
+        <div class="container">
+            <h2 class="section-title reveal">About Us</h2>
+            
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <h3>Precision in Every Trade</h3>
+                    <p>Trade Detector is a cutting-edge platform designed for traders who demand accuracy and speed. Our advanced algorithms analyze market patterns in real-time, providing you with actionable insights before the market moves.</p>
+                    <p>Founded by a team of expert traders and data scientists, we combine decades of market experience with machine learning technology to deliver the most reliable trading signals in the industry.</p>
+                    <p>Whether you're a day trader, swing trader, or long-term investor, our tools adapt to your strategy and help you make informed decisions with confidence.</p>
+                </div>
+                
+                <div class="stats-grid reveal">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="98">0</span>
+                        <div class="stat-label">Accuracy Rate %</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span>
+                        <div class="stat-label">K+ Active Users</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="24">0</span>
+                        <div class="stat-label">/7 Support</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="150">0</span>
+                        <div class="stat-label">Countries Served</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section id="topics">
+        <div class="container">
+            <h2 class="section-title reveal">Trading Topics</h2>
+            
+            <div class="topics-grid">
+                <div class="topic-card reveal">
+                    <div class="topic-icon">📊</div>
+                    <h3>Technical Analysis</h3>
+                    <p>Master chart patterns, indicators, and price action strategies. Learn to read market structure and identify high-probability trade setups with our comprehensive technical analysis tools.</p>
+                </div>
+                
+                <div class="topic-card reveal">
+                    <div class="topic-icon">📈</div>
+                    <h3>Fundamental Analysis</h3>
+                    <p>Understand economic indicators, earnings reports, and market sentiment. Our platform aggregates financial data to help you evaluate the true value of any asset.</p>
+                </div>
+                
+                <div class="topic-card reveal">
+                    <div class="topic-icon">⚡</div>
+                    <h3>Algorithmic Trading</h3>
+                    <p>Automate your strategies with our advanced algo-trading engine. Backtest your ideas and deploy them in live markets with millisecond execution speed.</p>
+                </div>
+                
+                <div class="topic-card reveal">
+                    <div class="topic-icon">🛡️</div>
+                    <h3>Risk Management</h3>
+                    <p>Protect your capital with professional risk management tools. Position sizing calculators, stop-loss optimizers, and portfolio correlation analysis.</p>
+                </div>
+                
+                <div class="topic-card reveal">
+                    <div class="topic-icon">🌐</div>
+                    <h3>Global Markets</h3>
+                    <p>Access real-time data from NSE, BSE, NYSE, NASDAQ, forex, and crypto markets. Multi-asset coverage ensures you never miss an opportunity.</p>
+                </div>
+                
+                <div class="topic-card reveal">
+                    <div class="topic-icon">🎓</div>
+                    <h3>Education Center</h3>
+                    <p>From beginner basics to advanced strategies, our educational resources help you continuously improve your trading skills and market knowledge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Section -->
+    <section id="details">
+        <div class="container">
+            <h2 class="section-title reveal">Platform Details</h2>
+            
+            <div class="details-wrapper">
+                <div class="details-content reveal">
+                    <div class="detail-item">
+                        <h3>Real-Time Data Processing</h3>
+                        <p>Our infrastructure processes millions of data points per second, ensuring you receive market updates faster than traditional platforms. Low latency connections to major exchanges worldwide.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="95%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h3>AI-Powered Predictions</h3>
+                        <p>Machine learning models trained on historical market data provide predictive analytics and pattern recognition. Stay ahead of market movements with our AI signals.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="88%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h3>Customizable Dashboards</h3>
+                        <p>Build your perfect trading workspace with drag-and-drop widgets. Monitor multiple timeframes, assets, and indicators simultaneously on a single screen.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="92%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="details-image reveal">
+                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.1); padding: 3rem; text-align: center;">
+                        <h3 style="font-family: 'Orbitron', sans-serif; margin-bottom: 2rem;">Why Choose Trade Detector?</h3>
+                        <ul style="list-style: none; text-align: left; color: var(--gray); line-height: 2;">
+                            <li>✓ Institutional-grade data feeds</li>
+                            <li>✓ Military-grade encryption</li>
+                            <li>✓ Mobile & desktop sync</li>
+                            <li>✓ Community-driven insights</li>
+                            <li>✓ Backtesting environment</li>
+                            <li>✓ API access for developers</li>
+                            <li>✓ Paper trading mode</li>
+                            <li>✓ 24/7 market monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <h3>Start Trading Smarter</h3>
+                    <p style="color: var(--gray); margin-bottom: 2rem; line-height: 1.8;">Ready to transform your trading journey? Contact our team for a personalized demo or support inquiries.</p>
+                    
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div>
+                            <strong style="color: var(--pure-white); display: block; margin-bottom: 0.5rem;">Address</strong>
+                            123 Financial District, Tech Park<br>
+                            Chennai, Tamil Nadu 600001
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <div>
+                            <strong style="color: var(--pure-white); display: block; margin-bottom: 0.5rem;">Phone</strong>
+                            +91 98765 43210
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <div>
+                            <strong style="color: var(--pure-white); display: block; margin-bottom: 0.5rem;">Email</strong>
+                            support@tradedetector.com
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span>🕐</span>
+                        <div>
+                            <strong style="color: var(--pure-white); display: block; margin-bottom: 0.5rem;">Business Hours</strong>
+                            Monday - Saturday: 9:00 AM - 8:00 PM IST
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form reveal">
+                    <form onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" required placeholder="Enter your full name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" required placeholder="your@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+91 98765 43210">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea required placeholder="Tell us about your trading goals..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">TRADE DETECTOR</div>
+            <p style="color: var(--gray); margin-bottom: 1rem;">Precision Trading Intelligence</p>
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#topics">Topics</a>
+                <a href="#details">Details</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 Trade Detector. All Rights Reserved.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">Disclaimer: Trading involves risk. Past performance does not guarantee future results.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="trade.js"> </script>
+</body>
+</html>
